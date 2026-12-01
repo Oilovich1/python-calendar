@@ -29,13 +29,13 @@
 1. Склонируйте репозиторий:
 
    ```bash
-   git clone https://github.com/Oilovich1/python-event-calendar.git
+   git clone https://github.com/Oilovich1/python-calendar.git
    ```
 
 2. Перейдите в папку проекта:
 
    ```bash
-   cd python-event-calendar
+   cd python-calendar
    ```
 
 3. Запустите приложение:
